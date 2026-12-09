@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://w1tylml512io"
-path="res://.godot/imported/gameindex.apple-touch-icon.png-4529511cdee7623adc434773c901808d.ctex"
+path="res://.godot/imported/gameindex.apple-touch-icon.png-9301dc00a6cb91be37c74a2ec2d01f2d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Web Build/gameindex.apple-touch-icon.png"
-dest_files=["res://.godot/imported/gameindex.apple-touch-icon.png-4529511cdee7623adc434773c901808d.ctex"]
+source_file="res://Web-Build/gameindex.apple-touch-icon.png"
+dest_files=["res://.godot/imported/gameindex.apple-touch-icon.png-9301dc00a6cb91be37c74a2ec2d01f2d.ctex"]
 
 [params]
 
