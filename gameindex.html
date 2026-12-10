@@ -92,7 +92,17 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="gameindex.icon.png" />
 <link rel="apple-touch-icon" href="gameindex.apple-touch-icon.png"/>
+<script>
+document.addEventListener("fullscreenchange", async () => {
+  if (!document.fullscreenElement || !screen.orientation?.lock) return;
 
+  try {
+    await screen.orientation.lock("landscape");
+  } catch (error) {
+    console.info("Landscape lock unavailable:", error.name);
+  }
+});
+</script>
 	</head>
 	<body>
 		<canvas id="canvas">
