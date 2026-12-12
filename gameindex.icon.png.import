@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cgk1b2ptcyiqc"
-path="res://.godot/imported/gameindex.icon.png-fff449dccdf429483398adef6676a774.ctex"
+path="res://.godot/imported/gameindex.icon.png-5cb56b4d9ce5c3279b79a5a14b6d6bcf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://gameindex.icon.png"
-dest_files=["res://.godot/imported/gameindex.icon.png-fff449dccdf429483398adef6676a774.ctex"]
+source_file="res://Web-Build/gameindex.icon.png"
+dest_files=["res://.godot/imported/gameindex.icon.png-5cb56b4d9ce5c3279b79a5a14b6d6bcf.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

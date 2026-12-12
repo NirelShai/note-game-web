@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://q7uygonfyfai"
-path="res://.godot/imported/gameindex.apple-touch-icon.png-6d3285c4a1b5be641bae696f933e704e.ctex"
+path="res://.godot/imported/gameindex.apple-touch-icon.png-9301dc00a6cb91be37c74a2ec2d01f2d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://gameindex.apple-touch-icon.png"
-dest_files=["res://.godot/imported/gameindex.apple-touch-icon.png-6d3285c4a1b5be641bae696f933e704e.ctex"]
+source_file="res://Web-Build/gameindex.apple-touch-icon.png"
+dest_files=["res://.godot/imported/gameindex.apple-touch-icon.png-9301dc00a6cb91be37c74a2ec2d01f2d.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0
